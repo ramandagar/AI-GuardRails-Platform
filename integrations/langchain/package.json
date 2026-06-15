@@ -1,0 +1,40 @@
+{
+  "name": "@guardrails-platform/langchain",
+  "version": "1.0.0",
+  "description": "LangChain integration for the AI Guardrails Platform",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./middleware": "./middleware.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "langchain",
+    "guardrails",
+    "ai-safety",
+    "ai-guardrails",
+    "llm",
+    "content-filter",
+    "agent-safety"
+  ],
+  "author": "AI Guardrails Platform",
+  "license": "MIT",
+  "peerDependencies": {
+    "langchain": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "langchain": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "middleware.js",
+    "README.md"
+  ]
+}
